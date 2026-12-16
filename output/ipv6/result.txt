@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-14 09:31:33,http://cdn5.163189.xyz/163189/rthk33
+2026-12-16 12:40:13,http://cdn5.163189.xyz/163189/rthk33
 
 📺央视频道,#genre#
 CCTV-1,http://cdn5.163189.xyz/163189/rthk33
@@ -11,6 +11,7 @@ CCTV-4,http://go.kdsvip.top/ysp/cctv4
 CCTV-5+,http://go.kdsvip.top/ysp/cctv5p
 CCTV-6,http://go.kdsvip.top/ysp/cctv6
 CCTV-7,http://go.kdsvip.top/ysp/cctv7
+CCTV-8,http://go.kdsvip.top/ysp/cctv8
 CCTV-12,http://cdn5.163189.xyz/163189/cctv12
 CCTV-12,http://go.kdsvip.top/ysp/cctv12
 CCTV-13,https://event.pull.hebtv.com/jishi/cp1.m3u8
@@ -21,18 +22,23 @@ CCTV-15,http://go.kdsvip.top/ysp/cctv15
 CCTV-16,http://cdn5.163189.xyz/163189/cctv16
 CCTV-16,http://go.kdsvip.top/ysp/cctv16
 CCTV-17,http://cdn5.163189.xyz/163189/cctv17
+CCTV-17,http://go.kdsvip.top/ysp/cctv17
 
 📡卫视频道,#genre#
+湖北卫视,http://go.kdsvip.top/ysp/hubws
 黑龙江卫视,http://go.kdsvip.top/ysp/hljws
 安徽卫视,http://go.kdsvip.top/ysp/ahws
 重庆卫视,http://go.kdsvip.top/ysp/cqws
 东南卫视,http://go.kdsvip.top/ysp/dnws
+甘肃卫视,http://go.kdsvip.top/ysp/gsws
 甘肃卫视,https://live.gstv.com.cn/live/oxfhvoy.m3u8
 广西卫视,http://go.kdsvip.top/ysp/gxws
+贵州卫视,http://go.kdsvip.top/ysp/gzws
 海南卫视,http://go.kdsvip.top/ysp/hainws
 河北卫视,http://go.kdsvip.top/ysp/hbws
 吉林卫视,http://go.kdsvip.top/ysp/jlws
 江西卫视,http://go.kdsvip.top/ysp/jxws
+辽宁卫视,http://go.kdsvip.top/ysp/lnws
 内蒙古卫视,http://go.kdsvip.top/ysp/nmgws
 宁夏卫视,http://go.kdsvip.top/ysp/nxws
 青海卫视,http://go.kdsvip.top/ysp/qhws
