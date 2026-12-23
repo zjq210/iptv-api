@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-22 03:40:36,http://cdn5.163189.xyz/163189/rthk33
+2026-12-24 01:00:28,http://cdn5.163189.xyz/163189/rthk33
 
 📺央视频道,#genre#
 CCTV-1,http://cdn5.163189.xyz/163189/rthk33
@@ -28,6 +28,7 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17
 
 📡卫视频道,#genre#
 浙江卫视,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
+浙江卫视,https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8
 北京卫视,http://go.kdsvip.top/ysp/bjws
 湖北卫视,http://go.kdsvip.top/ysp/hubws
 黑龙江卫视,http://go.kdsvip.top/ysp/hljws
@@ -50,9 +51,9 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17
 山西卫视,http://go.kdsvip.top/ysp/sxiws
 陕西卫视,http://go.kdsvip.top/ysp/sxws
 三沙卫视,http://go.kdsvip.top/ysp/ssws
+三沙卫视,http://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8
 三沙卫视,https://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8
 天津卫视,http://go.kdsvip.top/ysp/tjws
-天津卫视,https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/5f03d9f1684241f696b25a19ffc44145/main.m3u8
 西藏卫视,http://go.kdsvip.top/ysp/xzws
 新疆卫视,http://go.kdsvip.top/ysp/xjws
 云南卫视,http://go.kdsvip.top/ysp/wnws
