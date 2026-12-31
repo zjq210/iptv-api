@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-30 01:42:25,http://cdn5.163189.xyz/163189/rthk33
+2027-01-01 01:40:27,http://cdn5.163189.xyz/163189/rthk33
 
 📺央视频道,#genre#
 CCTV-1,http://cdn5.163189.xyz/163189/rthk33
@@ -24,12 +24,15 @@ CCTV-14,http://go.kdsvip.top/ysp/cctv14
 CCTV-14,https://event.pull.hebtv.com/jishi/cp2.m3u8#rtsp://103.251.96.71/PLTV/88888888/224/3221225783/10000100000000060000000000726027_0.smil?icpid=SSPID&amp;accounttype=1&amp;limitflux=-1&amp;limitdur=-1&amp;accountinfo=:20240213104135
 CCTV-15,http://go.kdsvip.top/ysp/cctv15
 CCTV-16,https://cdn.qd.je/163189.php?id=cctv16-2
+CCTV-16,http://cdn5.163189.xyz/163189/cctv16-2
 CCTV-16,http://go.kdsvip.top/ysp/cctv16
 CCTV-17,http://cdn5.163189.xyz/163189/cctv17
 CCTV-17,http://go.kdsvip.top/ysp/cctv17
 
 📡卫视频道,#genre#
 浙江卫视,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
+浙江卫视,https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8
+浙江卫视,http://go.kdsvip.top/ysp/zjws
 北京卫视,http://go.kdsvip.top/ysp/bjws
 湖北卫视,http://go.kdsvip.top/ysp/hubws
 黑龙江卫视,http://go.kdsvip.top/ysp/hljws
@@ -37,7 +40,6 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17
 重庆卫视,http://go.kdsvip.top/ysp/cqws
 东南卫视,http://go.kdsvip.top/ysp/dnws
 甘肃卫视,http://go.kdsvip.top/ysp/gsws
-甘肃卫视,https://live.gstv.com.cn/live/oxfhvoy.m3u8
 广西卫视,http://go.kdsvip.top/ysp/gxws
 贵州卫视,http://go.kdsvip.top/ysp/gzws
 海南卫视,http://go.kdsvip.top/ysp/hainws
@@ -45,19 +47,18 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17
 河北卫视,https://event.pull.hebtv.com/live/live101.m3u8
 河南卫视,http://go.kdsvip.top/ysp/henws
 吉林卫视,http://go.kdsvip.top/ysp/jlws
+江苏卫视,http://go.kdsvip.top/ysp/jsws
 江西卫视,http://go.kdsvip.top/ysp/jxws
 辽宁卫视,http://go.kdsvip.top/ysp/lnws
 内蒙古卫视,http://go.kdsvip.top/ysp/nmgws
 宁夏卫视,http://go.kdsvip.top/ysp/nxws
+宁夏卫视,http://www.ikerobot.com:1234/738910535
 青海卫视,http://go.kdsvip.top/ysp/qhws
 山东卫视,http://go.kdsvip.top/ysp/sdws
 山西卫视,http://go.kdsvip.top/ysp/sxiws
 陕西卫视,http://go.kdsvip.top/ysp/sxws
 四川卫视,http://go.kdsvip.top/ysp/scws
 三沙卫视,http://go.kdsvip.top/ysp/ssws
-三沙卫视,http://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8
-三沙卫视,https://hainaniptv.pages.dev/play?id=5
-三沙卫视,https://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8
 天津卫视,http://go.kdsvip.top/ysp/tjws
 西藏卫视,http://go.kdsvip.top/ysp/xzws
 新疆卫视,http://go.kdsvip.top/ysp/xjws
